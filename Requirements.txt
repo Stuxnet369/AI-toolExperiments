@@ -12,4 +12,8 @@ Tools List to Start With:
 - nanoBanana Google for images and Videos 
 - Google Flow, veo 
 - Replit VibeCoding 
-- 
+
+Python Dependencies:
+- simple-salesforce
+- requests
+- python-dotenv 
